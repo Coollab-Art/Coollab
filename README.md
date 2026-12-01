@@ -32,3 +32,7 @@ Coollab is made possible by the work of [all these lovely people](https://coolla
 If you would like to give a hand too, check out the [many different ways you could contribute](https://coollab-art.com/Contribute)!
 
 <a href="https://coollab-art.com/Contribute"><img width="1134" height="901" alt="image" src="https://github.com/user-attachments/assets/5f118447-9ab6-4bfd-b56d-2028e5746b93" /></a>
+
+## License
+
+Coollab's own code is licensed under GPL-3.0. It bundles [Mixbox](https://github.com/scrtwpns/mixbox) (`res/mixbox/`), which is © Secret Weapons and licensed separately under CC BY-NC 4.0; it is not covered by Coollab's GPL licence.
